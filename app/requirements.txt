@@ -1,5 +1,8 @@
 fastapi==0.136.3
 uvicorn[standard]==0.48.0
 requests==2.34.2
-PyJWT[crypto]==2.10.1
+PyJWT[crypto]==2.14.0
 PyYAML==6.0.3
+# Security floors for transitive deps (critical advisories)
+certifi>=2026.10.18
+anyio>=4.14.2
